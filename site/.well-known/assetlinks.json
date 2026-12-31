@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ro.financialarchitects.cheltuieli.test",
+      "sha256_cert_fingerprints": [
+        "B7:AD:85:BC:35:66:CF:93:44:3D:1B:63:2A:4E:1A:59:16:5D:1F:41:BB:63:3E:CF:44:32:BB:40:EA:91:ED:25"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ro.financialarchitects.cheltuieli.cloudcity",
+      "sha256_cert_fingerprints": [
+        "B7:AD:85:BC:35:66:CF:93:44:3D:1B:63:2A:4E:1A:59:16:5D:1F:41:BB:63:3E:CF:44:32:BB:40:EA:91:ED:25"
+      ]
+    }
+  }
+]
